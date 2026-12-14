@@ -1,0 +1,43 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.tmp_uv_cache/
+.ipynb_checkpoints/
+
+# Local databases, conversations, model artifacts and vector storage
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.bak
+*.safetensors
+*.pt
+*.pth
+dataset/qdrant_data/
+rerank_model/
+
+# Local experiment outputs and private handoff material
+runs/
+checkpoints/
+tmp/
+codex_handoff/
+AGENTS.md
+INTERVIEW_PREPARATION_DOSSIER.md
+.tmp_*
+*.log
+*.zip
+.DS_Store
+Thumbs.db
